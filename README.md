@@ -1,0 +1,23 @@
+# Работа 14. Работа с указателями
+
+Коноплин Дмитрий, бОТИ-261 · Вариант 14.
+
+## Условие
+
+В отдельной функции `countInRange` пройти по массиву указателем и подсчитать элементы в закрытом диапазоне `[low, high]`. При `low > high` вывести сообщение об ошибке.
+
+[Открыть блок-схему в draw.io](https://app.diagrams.net/?dark=auto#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)
+
+![Блок-схема. Меню](flowchart.png)
+
+![Блок-схема. Количество элементов в диапазоне](flowchart-2.png)
+
+## Контрольный пример
+
+Выберите пункт `7`, введите `5`, затем `-2 0 3 3 7` и границы `0 3`. Программа выводит `Количество элементов в диапазоне: 3`.
+
+## Практические задания
+
+1 — размеры указателей, 2 — два указателя на одно число, 3 — смещение указателя, 4 — проход по массиву, 5 — порядок байтов, 6 — размеры типов без `sizeof`, 7 — подсчёт элементов в диапазоне. Для выхода введите `0`.
+
+`practice.c` показывает размеры и адреса указателей, проход по массиву, порядок байтов и определение размеров типов по разности адресов соседних элементов.
